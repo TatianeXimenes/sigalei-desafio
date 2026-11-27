@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Dados baixados e gerados durante a coleta
+data/pdfs/
+data/parquet/
+
+# Arquivos temporários de processamento
+data/temp/
+*.tmp
+
+# Logs da execução
+logs/
+*.log
+
+# Arquivos de configuração com dados locais ou sensíveis
+.env
