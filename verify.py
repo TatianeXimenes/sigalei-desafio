@@ -6,7 +6,8 @@ import pandas as pd
 
 # Configurações
 
-ARQUIVO_PADRAO = Path("/home/tatiane/repositorios/sigalei-desafio/data/parquet/diarios_oficiais.parquet")
+#ARQUIVO_PADRAO = Path("/home/tatiane/repositorios/sigalei-desafio/data/parquet/diarios_oficiais.parquet")
+ARQUIVO_PADRAO = Path(__file__).resolve().parent / "data/parquet/diarios_oficiais.parquet"
 
 COLUNAS_OBRIGATORIAS = [
     "municipio",
