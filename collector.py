@@ -991,3 +991,13 @@ def executar_coleta(data_inicio=None, data_fim=None):
 
     return registros
 
+def main():
+    parser = argparse.ArgumentParser(description="Coletor de Diários Oficiais.")
+    parser.add_argument("--inicio", help="YYYY-MM-DD")
+    parser.add_argument("--fim", help="YYYY-MM-DD")
+    args = parser.parse_args()
+    logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
+    executar_coleta(args.inicio, args.fim)
+
+if __name__ == "__main__":
+    main()
